@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html> 
+<head>
+    <title >Personal Profile Page</title>
+    <link rel="stylesheet" href="style.css"></head>
+<body>
+<section id="Home">My Personal Profile Page</section>
+<nav class="navbar">
+    <a href="#Home">Home</a>
+    <a href="#About">About Section</a>
+    <a href="#Skill">Skill Table</a>
+    <a href="contact.html">Contact Form</a>
+</nav>
+</div>
+<br>
+<section id="About" class="container">
+<article>
+      <img src="Alger.jpg" id="profilePic" width="20%" alt="My Photo">
+      <h2 class="letter">About Me</h2>
+      <h3>Alger F. Aranain</h3>
+        <p>Hello! I'm a student who is always willing to learn and try new things. I also enjoy working with technology and building simple webserver.</p>
+<ul>
+    <li>Learning new skills and discovering new ideas that help me grow.</li>
+    <li>Watching movies and reading, especially novels and other interesting manga.</li>
+    <li>Connecting and spending quality time with my family and friends.</li>
+    <li>Listening to music to relax and enjoy my free time.</li>
+    <li>Exploring new interests that help me develop as a person.</li>
+</ul>
+    </article>
+</section>
+<br>
+<br>
+<br>
+<br>
+<br>
+<section id="Skill" class="container">
+    <h2>Skills</h2>
+
+    <table>
+        <tr>
+            <th>Skill</th>
+            <th>Level</th>
+        </tr>
+        <tr>
+            <td>Hardworking</td>
+            <td>Excellent</td>
+        </tr>
+        <tr>
+            <td>Time Management</td>
+            <td>VeryGood</td>
+        </tr>
+        <tr>
+            <td>Problem Solving</td>
+            <td>Good</td>
+        </tr>
+        <tr>
+            <td>Communication</td>
+            <td>Good</td>
+        </tr>
+        <tr>
+            <td>Teamwork</td>
+            <td>VeryGood</td>
+        </tr>
+        <tr>
+            <td>Adaptability</td>
+            <td>Excellent</td>
+        </tr>
+            <tr>
+                <td>Technical Skills</td>
+                <td>Good</td>
+            </tr>
+            <tr>
+                <td>Creativity</td>
+                <td>VeryGood</td>
+    </table>
+</section>
+</body>
+<footer >
+    <p>© 2026 All rights reserved. No part of this work may be reproduced, distributed, or transmitted in any form or by any means without prior written permission from the author, except for brief quotations used for educational or review purposes.</p>
+</footer>
+<script>
+let img = document.getElementById("profilePic");
+
+img.addEventListener("click", function() {
+  img.classList.toggle("zoomed");
+});
+</script>
+</html>

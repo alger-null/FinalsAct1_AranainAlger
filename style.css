@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 2px;
+    padding-top: 40px;
+    background: hwb(207 31% 0% / 0.945); 
+    padding: 20px;
+}
+head#title {
+    background-color: #180d0d;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+#Home {
+    background-color: hwb(0 100% 0% / 0.945);
+    text-align: center;
+    padding: 5px;
+    margin: auto;
+}
+#About {
+    background-color: hwb(0 27% 69% / 0.945);
+    background: #fcfcfc; 
+    padding: 20px; 
+    border-radius: 6px; max-width: 500px; 
+    margin: auto; 
+    box-shadow: 0 2px 8px rgb(7, 2, 2);
+}
+#Skill {
+    background-color: hwb(0 27% 69% / 0.945);
+    background: #fcfcfc; 
+    padding: 20px; 
+    border-radius: 6px; max-width: 500px; 
+    margin: auto; 
+    box-shadow: 0 2px 8px rgb(7, 2, 2);
+}
+.container { 
+    background: #fcfcfc; 
+    padding: 20px; 
+    border-radius: 6px; max-width: 500px; 
+    margin: auto; 
+    box-shadow: 0 2px 8px rgb(7, 2, 2); 
+}
+input[type=text], input[type=email], textarea, select 
+{
+    width: 100%; 
+    padding: 10px; 
+    margin-top: 6px; 
+    margin-bottom: 16px;
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+    box-sizing: border-box;
+}
+button { 
+    background-color: #3498db; 
+    color: white; 
+    padding: 12px 20px;
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer; 
+}
+button:hover { 
+    background-color: #8100fa; 
+}
+#profilePic {
+  cursor: pointer;
+  transition: transform 0.1s ease;
+  
+}
+.zoomed {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(2);
+  z-index: 1500;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #180d0d;
+    color: white;
+    margin-top: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #3b82f6;
+    color: white;
+}
+.navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #1f2937;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #60a5fa;
+}

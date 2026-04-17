@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Profile Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html">Back to Home</a>
+    </nav>
+<div class="container">
+<section id="Contact" class="container">
+<h2>Contact Us</h2>
+<form action="result.html" method="GET" id="contactForm">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="_replyto" placeholder="your.email@example.com" required>
+
+    <label for="subject">Subject</label>
+    <input type="text" id="subject" name="subject" placeholder="Subject" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" placeholder="Write your message..." rows="5" required></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+</section>
+<br>
+</body>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  localStorage.setItem("name", document.getElementById("name").value);
+  localStorage.setItem("email", document.getElementById("email").value);
+  localStorage.setItem("subject", document.getElementById("subject").value);
+  localStorage.setItem("message", document.getElementById("message").value);
+
+  window.location.href = "result.html";
+});
+</script>
